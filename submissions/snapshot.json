@@ -3,16 +3,16 @@
   "content_id": "dsa-six-patterns",
   "content_version": "1.0.0",
   "course_commit": "9ffbbd0d905c1f84886d9190764e0ebee9c31695",
-  "generated_at": "2026-12-16T09:04:57Z",
+  "generated_at": "2026-12-16T09:06:07Z",
   "installation_id": "2993c3ac-7f8a-48e0-8c76-2fc99490778f",
   "integrity_flags": [],
-  "log_head_hash": "c960c1afa505f6e89ccb1c4ed52291cbcb2e0cc6c9be101689db013ad853e786",
-  "log_head_seq": 101,
-  "previous_commit": "38e73d1b89aee3701cf084e00e7346e744c283ca",
-  "previous_snapshot_hash": "bef0e808d0852b55a1c193e4999637b7e366efd130cff1fc0a0f56d7d65927ce",
+  "log_head_hash": "db06b0dc350e7e4f9a60030b0b8d812a2127bfb5404fa9e410a1487de9a2e517",
+  "log_head_seq": 102,
+  "previous_commit": "f7b49bfe69d0937a25ebf7b604792f7584b047bc",
+  "previous_snapshot_hash": "a47dea086f1ff3c7eb226f474ca0c3943bf507da9cc2639ea8ffc748cf60ffa5",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "109fc973-2909-4421-9cd3-7f206151c174",
+  "snapshot_id": "bec4c070-2060-4be5-9efa-8b604c889ba4",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -372,9 +372,12 @@
         "activities": [
           {
             "activity_id": "m4-binary-search",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 3,
+              "score": 3
+            },
+            "passed": true
           },
           {
             "activity_id": "m4-check-1024",
@@ -449,7 +452,7 @@
             "passed": false
           }
         ],
-        "activities_passed": 4,
+        "activities_passed": 5,
         "activities_total": 11,
         "best_assessment": null,
         "module_id": "m4-binary-search"
@@ -669,7 +672,7 @@
         "module_id": "m6-revision-lab"
       }
     ],
-    "xp_total": 264
+    "xp_total": 273
   },
   "work_files": [
     "work/m1-big-o-hashing/m1-contains-duplicate.py",
@@ -684,6 +687,7 @@
     "work/m3-stack-queue/m3-fix-queue.py",
     "work/m3-stack-queue/m3-min-stack.py",
     "work/m3-stack-queue/m3-queue-stacks.py",
-    "work/m3-stack-queue/m3-valid-parentheses.py"
+    "work/m3-stack-queue/m3-valid-parentheses.py",
+    "work/m4-binary-search/m4-binary-search.py"
   ]
 }
